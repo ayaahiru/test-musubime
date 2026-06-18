@@ -56,7 +56,7 @@ export default function Hero() {
 
           {/* CTAボタン */}
           <div className="mb-5">
-            <a href="#contact">
+            <a href="/satei">
               <Image
                 src="/images/cta-btn.png"
                 alt="無料査定を申し込む"

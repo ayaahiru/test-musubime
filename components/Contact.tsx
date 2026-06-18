@@ -31,7 +31,7 @@ export default function Contact() {
               翌営業日までにご連絡いたします
             </p>
             <a
-              href="#"
+              href="/satei"
               className="block py-3 px-6 rounded-lg font-bold text-sm transition-opacity hover:opacity-90"
               style={{
                 backgroundColor: "var(--color-accent)",

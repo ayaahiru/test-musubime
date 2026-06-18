@@ -18,7 +18,7 @@ export default function Header() {
           <a href="#flow" className="hover:opacity-70 transition-opacity">買取の流れ</a>
           <a href="#faq" className="hover:opacity-70 transition-opacity">よくある質問</a>
           <a
-            href="#contact"
+            href="/satei"
             className="px-5 py-2 rounded text-white text-sm font-medium transition-opacity hover:opacity-90"
             style={{ backgroundColor: "var(--color-primary)", fontFamily: "sans-serif" }}
           >
@@ -46,7 +46,7 @@ export default function Header() {
           <a href="#flow" onClick={() => setMenuOpen(false)}>買取の流れ</a>
           <a href="#faq" onClick={() => setMenuOpen(false)}>よくある質問</a>
           <a
-            href="#contact"
+            href="/satei"
             onClick={() => setMenuOpen(false)}
             className="px-5 py-2 rounded text-white text-sm font-medium text-center"
             style={{ backgroundColor: "var(--color-primary)" }}

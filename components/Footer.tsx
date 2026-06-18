@@ -25,7 +25,7 @@ export default function Footer() {
             <a href="#reasons" className="hover:text-white transition-colors">結び目不動産が選ばれる理由</a>
             <a href="#flow" className="hover:text-white transition-colors">買取の流れ</a>
             <a href="#faq" className="hover:text-white transition-colors">よくある質問</a>
-            <a href="#contact" className="hover:text-white transition-colors">無料査定・ご相談</a>
+            <a href="/satei" className="hover:text-white transition-colors">無料査定・ご相談</a>
           </nav>
         </div>
 
